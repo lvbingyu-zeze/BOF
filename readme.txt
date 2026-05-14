@@ -1,0 +1,1 @@
+This code implements the core BOF (GM-CEO and GAV-ACO) algorithm proposed in the paper. To demonstrate functionality, we run it on a sample set. 
